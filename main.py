@@ -11,7 +11,7 @@ from matcher import compute_match_score, evaluates_virtual_interview
 from applier import apply_to_job, close_browser
 from notifier import notify_application
 from config import (
-    GEMINI_API_KEY,
+    FREEAI_API_KEY,
     TELEGRAM_BOT_TOKEN,
     TELEGRAM_CHAT_ID,
     PREFERRED_LOCATIONS,

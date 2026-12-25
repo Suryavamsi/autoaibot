@@ -2,7 +2,7 @@
 
 **AI-Powered Job Discovery, Resume Matching & Application Automation**
 
-AutoAIBot is a Python-based AI job automation project designed to simplify the job search process. It discovers relevant job opportunities, evaluates job descriptions against a candidate profile using Google Gemini, and automates eligible application workflows.
+AutoAIBot is a Python-based AI job automation project designed to simplify the job search process. It discovers relevant job opportunities, evaluates job descriptions against a candidate profile using FreeAI, and automates eligible application workflows.
 
 The goal is to reduce repetitive job-search activities and help candidates focus on opportunities that match their skills, experience, and work preferences.
 
@@ -10,7 +10,7 @@ The goal is to reduce repetitive job-search activities and help candidates focus
 
 - **Automated Job Discovery:** Fetches job opportunities from LinkedIn, Indeed, and Google through JobSpy.
 - **Multiple Job Preferences:** Supports remote opportunities across India and hybrid opportunities in Hyderabad.
-- **AI-Powered Job Matching:** Uses Google Gemini to evaluate job descriptions against a candidate profile.
+- **AI-Powered Job Matching:** Uses FreeAI to evaluate job descriptions against a candidate profile.
 - **Match Score Evaluation:** Generates a relevance score between 0 and 100.
 - **Interview Preference Filtering:** Evaluates virtual-interview availability.
 - **Browser Automation:** Uses Playwright for supported application workflows.
@@ -22,7 +22,7 @@ The goal is to reduce repetitive job-search activities and help candidates focus
 
 1. **Job Discovery:** Collects recent job opportunities for selected technical roles.
 2. **Job Filtering:** Separates remote opportunities and Hyderabad hybrid opportunities.
-3. **AI Evaluation:** Sends job descriptions to Google Gemini for candidate-profile matching.
+3. **AI Evaluation:** Sends job descriptions to FreeAI for candidate-profile matching.
 4. **Relevance Assessment:** Calculates a match score and evaluates virtual-interview support.
 5. **Application Workflow:** Initiates browser automation for opportunities meeting the configured criteria.
 6. **Notifications:** Sends application updates through Telegram.
@@ -49,7 +49,7 @@ AutoAIBot-AI-Router/
 | Technology | Purpose |
 |---|---|
 | Python | Core application |
-| Google Gemini API | AI-powered job matching |
+| FreeAI API | AI-powered job matching |
 | JobSpy | Job discovery |
 | Playwright | Browser automation |
 | Telegram Bot API | Notifications |
@@ -102,7 +102,7 @@ playwright install chromium
 Create a `.env` file:
 
 ```env
-GEMINI_API_KEY=your_gemini_api_key
+FREEAI_API_KEY=your_freeai_api_key
 TELEGRAM_BOT_TOKEN=your_telegram_bot_token
 TELEGRAM_CHAT_ID=your_telegram_chat_id
 ```
