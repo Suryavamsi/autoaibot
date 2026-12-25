@@ -4,8 +4,8 @@ from dotenv import load_dotenv
 # Load environment variables from .env file
 load_dotenv()
 
-# Google Gemini API key
-GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
+# FreeAI API key
+FREEAI_API_KEY = os.getenv("FREEAI_API_KEY")
 
 # Telegram bot configuration
 TELEGRAM_BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN")
